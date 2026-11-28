@@ -1,0 +1,4 @@
+upstream: https://github.com/liumingmin/goutils
+commit: 45c9b363896c765b90c045b39a70e703a25340c4
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).

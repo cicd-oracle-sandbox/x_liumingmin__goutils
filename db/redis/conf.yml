@@ -1,0 +1,32 @@
+log:
+  filename: "test.log"
+  logLevel: debug
+  stdout: true
+redises:
+  -
+    key: rds-sentinel
+    addrs:
+      - 127.0.0.1:6379
+    pool_size: 2
+    db: 2
+    #masterName: mymaster
+    password:
+    #sentinelPassword:
+  -
+    key: rds-cluster
+    addrs:
+      - 127.0.0.1:6379
+    pool_size: 2
+    password:
+    readOnly: true
+    routeByLatency: true
+    routeRandomly: true
+  -
+    key: rdscdb
+    addrs:
+      - 127.0.0.1:6379
+    pool_size: 2
+    password:
+    readOnly: true
+    routeByLatency: true
+    routeRandomly: true    

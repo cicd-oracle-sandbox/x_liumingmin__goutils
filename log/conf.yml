@@ -1,0 +1,10 @@
+log:
+  filename: "ssgpaksync.log"
+  logLevel: debug
+  stdout: true
+  fileOut: true
+  httpOut: true
+  outputEncoder: json
+  contentEncoder: utf-8
+  httpUrl: "http://127.0.0.1:8053/goutils/log"
+  httpDebug: true

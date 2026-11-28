@@ -1,0 +1,5 @@
+log:
+  #filename: "test.log"
+  logLevel: info
+  stdout: true
+  fileOut: true
